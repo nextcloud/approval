@@ -6,6 +6,8 @@
 import { createInfoModal, createFilesRequestModal } from './modals.js'
 import { getUserRequesterRules } from './helpers.js'
 
+import '@nextcloud/dialogs/style.css'
+
 createInfoModal()
 createFilesRequestModal()
 

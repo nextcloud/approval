@@ -7,6 +7,8 @@ import { createApp } from 'vue'
 import DashboardPending from './views/DashboardPending.vue'
 import { translate as t, translatePlural as n } from '@nextcloud/l10n'
 
+import '@nextcloud/dialogs/style.css'
+
 const app = createApp(DashboardPending)
 
 app.mixin({ methods: { t, n } })
