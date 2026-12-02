@@ -21,6 +21,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 - Update php, js dependencies, and workflows [#443](https://github.com/nextcloud/approval/pull/443) @lukasdotcom
 - Add release relay job [#453](https://github.com/nextcloud/approval/pull/453) @AndyScherzinger
 
+### Fixed
+
+- Store tag and file IDs as bigint for snowflake IDs on Nextcloud 36
+
 ## 3.3.2 - 2026-09-17
 
 ### Changed
