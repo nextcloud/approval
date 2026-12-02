@@ -12,6 +12,8 @@ import { respondAction } from './actions/respondAction.ts'
 import { approveAction } from './actions/approveAction.ts'
 import { rejectAction } from './actions/rejectAction.ts'
 
+import '@nextcloud/dialogs/style.css'
+
 if (!OCA.Approval) {
 	OCA.Approval = {
 		actionIgnoreLists: [
