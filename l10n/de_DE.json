@@ -33,7 +33,7 @@
     "Please check my approval request" : "Bitte überprüfen Sie meine Genehmigungsanfrage",
     "Approval workflows" : "Arbeitsabläufe für Genehmigungen",
     "Let users approve or reject files" : "Lassen Sie Dateien von Benutzern genehmigen oder ablehnen",
-    "Approve/reject files based on workflows defined by admins.\n\n**Warning**: The DocuSign integration is no longer part of this app\nand can be installed with [this app](https://apps.nextcloud.com/apps/integration_docusign)." : "Prüfen/Ablehnen von Dateien, basierend auf von der Administration definierten Workflows.\n\n**Warnung**: Die DocuSign-Integration ist nicht mehr Teil dieser App\nund kann mit [dieser App](https://apps.nextcloud.com/apps/integration_docusign) installiert werden.",
+    "Approve/reject files based on workflows defined by admins.\n\n**Warning**: The DocuSign integration is no longer part of this app\nand can be installed with [this app](https://apps.nextcloud.com/apps/integration_docusign)." : "Prüfen/Ablehnen von Dateien, basierend auf von der Administration definierten Workflows.\n\n**Achtung**: Die DocuSign-Integration ist nicht mehr Teil dieser App\nund kann mit [dieser App](https://apps.nextcloud.com/apps/integration_docusign) installiert werden.",
     "Cancel" : "Abbrechen",
     "All fields are required" : "Alle Felder sind erforderlich",
     "All tags must be different" : "Alle Schlagworte müssen sich unterscheiden",
