@@ -8,6 +8,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 3.4.0 - 2026-12-02
+
+### Added
+
+- Add support for Nextcloud 36
+- Support audit logging [#461](https://github.com/nextcloud/approval/pull/461) @lukasdotcom
+- Emit ApprovalStateChangedEvent on approval state changes [#449](https://github.com/nextcloud/approval/pull/449) @xyonium
+
+### Changed
+
+- Update php, js dependencies, and workflows [#443](https://github.com/nextcloud/approval/pull/443) @lukasdotcom
+- Add release relay job [#453](https://github.com/nextcloud/approval/pull/453) @AndyScherzinger
+
+### Fixed
+
+- Store tag and file IDs as bigint for snowflake IDs on Nextcloud 36
+
 ## 3.3.2 - 2026-09-17
 
 ### Changed
