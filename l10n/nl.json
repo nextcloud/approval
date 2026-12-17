@@ -5,7 +5,7 @@
     "{user} rejected {file}" : "{user} wees {file} af",
     "Your approval was requested on {file}" : "Je goedkeuring is gevraagd voor {file}",
     "Your approval was requested on {file} by {who}" : "Je goedkeuring voor {file} is gevraagd door {who}",
-    "You requested approval on {file}" : "Je hebt goedkeuring gevraagd voor {file}",
+    "You requested approval on {file}" : "Je vroeg goedkeuring voor {file}",
     "A guest user" : "Een gastgebruiker",
     "Approval" : "Goedkeuring",
     "<strong>Approval</strong> events" : "<strong>Goedkeurings</strong>activiteiten",
