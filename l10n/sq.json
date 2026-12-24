@@ -1,0 +1,10 @@
+{ "translations": {
+    "Cancel" : "Anullo",
+    "Create" : "Krijo",
+    "Approve" : "Mirato",
+    "Approved" : "Të miratuara",
+    "you" : "ju",
+    "No recommendations. Start typing." : "Nuk ka rekomandime. Filloni të shkruani.",
+    "Warning" : "Kujdes"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
