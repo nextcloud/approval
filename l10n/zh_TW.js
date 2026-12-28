@@ -102,7 +102,7 @@ OC.L10N.register(
     "Approval information" : "批准資訊",
     "Who?" : "誰？",
     "Impossible to get user/group/circle list" : "無法取得使用者／群組／小圈圈清單",
-    "No recommendations. Start typing." : "無建議。開始輸入。",
+    "No recommendations. Start typing." : "無建議。請開始輸入。",
     "No result." : "無結果。",
     "Select approval workflow" : "選取批准工作流程",
     "File will be automatically shared with everybody allowed to approve." : "檔案將會自動與所有允許批准的人分享。",
